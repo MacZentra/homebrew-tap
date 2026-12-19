@@ -2,6 +2,57 @@
 
 Release notes for MacZentra, newest first. Releases are Apple silicon (arm64) only, signed and notarized.
 
+## 1.3.7 (2026-12-19)
+
+- Developer Junk finds more to clean up, including old Rust build folders and the iOS Simulator cache
+- Stronger protection for system and developer files
+- Sizes, memory and battery readings match your Mac more closely
+- Compare what grew on your disk with an earlier scan
+- Clearer System Data screen and better support for Macs set to other languages
+- Bug fixes and stability improvements
+
+## 1.3.6 (2026-12-17)
+
+- The Battery drain view works on macOS 27
+- You hear about new versions while MacZentra is in the menu bar
+- Bug fixes and stability improvements
+
+## 1.3.5 (2026-12-17)
+
+- New Battery drain view shows which apps use your battery
+- Better protection for your projects
+- Improved translations in all 12 languages
+
+## 1.3.4 (2026-12-17)
+
+- System Monitor explains why your Mac is slow and how to fix it
+- Smarter alerts for memory, processor and disk space
+- Better protection for your projects
+
+## 1.3.3 (2026-12-10)
+
+- Cleanup lists show the space you will genuinely free
+- More accurate results when finding similar photos and videos
+- Smoother scrolling and a steadier System Monitor
+
+## 1.3.2 (2026-12-08)
+
+- System Monitor shows what grew on your disk, with a new Developer view
+- Similar Media recognizes HEIC and AVIF photos
+- White is the new default appearance
+
+## 1.3.1 (2026-12-07)
+
+- More System Monitor controls, alerts and usage history
+- Adjustable interface size for large displays
+- Export removed files from History
+
+## 1.3.0 (2026-12-04)
+
+- A new White appearance
+- An expanded System Monitor
+- Safer duplicate selection in Storage Insights
+
 ## 1.2.0 (2026-11-09)
 
 - 7-day premium trial
