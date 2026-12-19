@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "maczentra" do
-  version "1.3.6"
-  sha256 "d1a4c8190dc1d8e3e9e300dc3971dedda8a7724f5dcdb2d61b3ddfe7db15c700"
+  version "1.3.7"
+  sha256 "94f8696487ce096341b749434cac33fb591d0dcb4a5cc43b01d44cd3e53b0fda"
 
   url "https://maczentra.com/downloads/MacZentra_#{version}_aarch64.dmg"
   name "MacZentra"
